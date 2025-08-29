@@ -1,0 +1,129 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="form-container">
+    <div class="form-card">
+        <h2 class="title">📝 Register New Student</h2>
+        <form method="POST">
+            {% csrf_token %}
+            {{ form.non_field_errors }}
+
+            <div class="form-group">
+                {{ form.username.label_tag }}
+                {{ form.username }}
+                <small class="help-text">Enter a unique username.</small>
+            </div>
+
+            <div class="form-group">
+                {{ form.email.label_tag }}
+                {{ form.email }}
+            </div>
+
+            <div class="form-group">
+                {{ form.password1.label_tag }}
+                {{ form.password1 }}
+                <small class="help-text">Password must be at least 8 characters, not too common, and not entirely numeric.</small>
+            </div>
+
+            <div class="form-group">
+                {{ form.password2.label_tag }}
+                {{ form.password2 }}
+                <small class="help-text">Enter the same password again for verification.</small>
+            </div>
+
+            <button type="submit" class="btn btn-success">✅ Save</button>
+        </form>
+    </div>
+</div>
+
+<style>
+    .form-container {
+        display: flex;
+        justify-content: center;
+        padding: 40px 20px;
+    }
+
+    .form-card {
+        background: rgba(255, 255, 255, 0.95);
+        padding: 30px;
+        border-radius: 16px;
+        width: 100%;
+        max-width: 500px;
+        box-shadow: 0 6px 16px rgba(0,0,0,0.2);
+        animation: fadeIn 0.5s ease-in-out;
+    }
+
+    .title {
+        font-size: 24px;
+        font-weight: bold;
+        margin-bottom: 20px;
+        text-align: center;
+        color: #2c3e50;
+    }
+
+    .form-group {
+        margin-bottom: 18px;
+    }
+
+    .form-group label {
+        font-weight: bold;
+        display: block;
+        margin-bottom: 6px;
+        color: #34495e;
+    }
+
+    .form-group input {
+        width: 100%;
+        padding: 10px 12px;
+        border-radius: 8px;
+        border: 1px solid #ccc;
+        font-size: 14px;
+        transition: border 0.2s;
+    }
+
+    .form-group input:focus {
+        border-color: #2980b9;
+        outline: none;
+    }
+
+    .help-text {
+        font-size: 12px;
+        color: #777;
+    }
+
+    .btn {
+        width: 100%;
+        padding: 12px;
+        border-radius: 10px;
+        font-size: 16px;
+        font-weight: bold;
+        text-align: center;
+        border: none;
+        cursor: pointer;
+        transition: 0.2s;
+    }
+
+    .btn-success {
+        background: #27ae60;
+        color: white;
+    }
+
+    .btn-success:hover {
+        background: #219150;
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(10px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Mobile Responsive */
+    @media (max-width: 600px) {
+        .form-card {
+            padding: 20px;
+        }
+        .title {
+            font-size: 20px;
+        }
+    }
+</style>
+{% endblock %}

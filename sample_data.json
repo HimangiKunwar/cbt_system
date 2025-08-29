@@ -1,0 +1,5626 @@
+[
+    {
+        "model": "cbt_app.subject",
+        "pk": 1,
+        "fields": {
+            "name": "Python Developer Recruitment Test"
+        }
+    },
+    {
+        "model": "cbt_app.exam",
+        "pk": 2,
+        "fields": {
+            "subject": 1,
+            "name": "Python Developer Skill Assessment",
+            "duration_minutes": 45,
+            "published": true
+        }
+    },
+    {
+        "model": "cbt_app.question",
+        "pk": 3,
+        "fields": {
+            "exam": 2,
+            "text": "Which keyword is used to define a function in Python?",
+            "marks": 1
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 4,
+        "fields": {
+            "question": 3,
+            "text": "function",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 5,
+        "fields": {
+            "question": 3,
+            "text": "def",
+            "is_correct": true
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 6,
+        "fields": {
+            "question": 3,
+            "text": "lambda",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 7,
+        "fields": {
+            "question": 3,
+            "text": "func",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.question",
+        "pk": 8,
+        "fields": {
+            "exam": 2,
+            "text": "Which library is used for data analysis in Python?",
+            "marks": 1
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 9,
+        "fields": {
+            "question": 8,
+            "text": "NumPy",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 10,
+        "fields": {
+            "question": 8,
+            "text": "Pandas",
+            "is_correct": true
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 11,
+        "fields": {
+            "question": 8,
+            "text": "Matplotlib",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 12,
+        "fields": {
+            "question": 8,
+            "text": "All of the above",
+            "is_correct": true
+        }
+    },
+    {
+        "model": "cbt_app.question",
+        "pk": 13,
+        "fields": {
+            "exam": 2,
+            "text": "What is the file extension for Python files?",
+            "marks": 1
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 14,
+        "fields": {
+            "question": 13,
+            "text": ".python",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 15,
+        "fields": {
+            "question": 13,
+            "text": ".pt",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 16,
+        "fields": {
+            "question": 13,
+            "text": ".py",
+            "is_correct": true
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 17,
+        "fields": {
+            "question": 13,
+            "text": ".pyt",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.question",
+        "pk": 18,
+        "fields": {
+            "exam": 2,
+            "text": "Which keyword is used for loop in Python?",
+            "marks": 1
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 19,
+        "fields": {
+            "question": 18,
+            "text": "for",
+            "is_correct": true
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 20,
+        "fields": {
+            "question": 18,
+            "text": "loop",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 21,
+        "fields": {
+            "question": 18,
+            "text": "iterate",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 22,
+        "fields": {
+            "question": 18,
+            "text": "while",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.question",
+        "pk": 23,
+        "fields": {
+            "exam": 2,
+            "text": "What is the output of 3**2 in Python?",
+            "marks": 1
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 24,
+        "fields": {
+            "question": 23,
+            "text": "6",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 25,
+        "fields": {
+            "question": 23,
+            "text": "9",
+            "is_correct": true
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 26,
+        "fields": {
+            "question": 23,
+            "text": "8",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 27,
+        "fields": {
+            "question": 23,
+            "text": "None",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.question",
+        "pk": 28,
+        "fields": {
+            "exam": 2,
+            "text": "Which Python statement is used to handle exceptions?",
+            "marks": 1
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 29,
+        "fields": {
+            "question": 28,
+            "text": "try-except",
+            "is_correct": true
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 30,
+        "fields": {
+            "question": 28,
+            "text": "error-handling",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 31,
+        "fields": {
+            "question": 28,
+            "text": "catch",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 32,
+        "fields": {
+            "question": 28,
+            "text": "throw",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.question",
+        "pk": 33,
+        "fields": {
+            "exam": 2,
+            "text": "Which data type is immutable in Python?",
+            "marks": 1
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 34,
+        "fields": {
+            "question": 33,
+            "text": "list",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 35,
+        "fields": {
+            "question": 33,
+            "text": "dict",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 36,
+        "fields": {
+            "question": 33,
+            "text": "tuple",
+            "is_correct": true
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 37,
+        "fields": {
+            "question": 33,
+            "text": "set",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.question",
+        "pk": 38,
+        "fields": {
+            "exam": 2,
+            "text": "Which method is used to add an item to a list?",
+            "marks": 1
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 39,
+        "fields": {
+            "question": 38,
+            "text": "add()",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 40,
+        "fields": {
+            "question": 38,
+            "text": "append()",
+            "is_correct": true
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 41,
+        "fields": {
+            "question": 38,
+            "text": "insert()",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 42,
+        "fields": {
+            "question": 38,
+            "text": "push()",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.question",
+        "pk": 43,
+        "fields": {
+            "exam": 2,
+            "text": "What does PEP stand for in Python?",
+            "marks": 1
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 44,
+        "fields": {
+            "question": 43,
+            "text": "Python Enhancement Proposal",
+            "is_correct": true
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 45,
+        "fields": {
+            "question": 43,
+            "text": "Python Execution Program",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 46,
+        "fields": {
+            "question": 43,
+            "text": "Programming Example Project",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 47,
+        "fields": {
+            "question": 43,
+            "text": "Python Error Prevention",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.question",
+        "pk": 48,
+        "fields": {
+            "exam": 2,
+            "text": "Which symbol is used for comments in Python?",
+            "marks": 1
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 49,
+        "fields": {
+            "question": 48,
+            "text": "//",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 50,
+        "fields": {
+            "question": 48,
+            "text": "#",
+            "is_correct": true
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 51,
+        "fields": {
+            "question": 48,
+            "text": "/* */",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 52,
+        "fields": {
+            "question": 48,
+            "text": "<!-- -->",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.question",
+        "pk": 53,
+        "fields": {
+            "exam": 2,
+            "text": "What is the output of 3//2 in Python?",
+            "marks": 1
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 54,
+        "fields": {
+            "question": 53,
+            "text": "None",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 55,
+        "fields": {
+            "question": 53,
+            "text": "1",
+            "is_correct": true
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 56,
+        "fields": {
+            "question": 53,
+            "text": "1.5",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 57,
+        "fields": {
+            "question": 53,
+            "text": "2",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.question",
+        "pk": 58,
+        "fields": {
+        "exam": 2,
+        "text": "Which of the following is correct statement",
+        "marks": 1
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 59,
+        "fields": {
+            "question": 58,
+            "text": "set is immutable",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 60,
+        "fields": {
+            "question": 58,
+            "text": "set elements are immutable",
+            "is_correct": true
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 61,
+        "fields": {
+            "question": 58,
+            "text": "set and elements are immutable",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 62,
+        "fields": {
+            "question": 58,
+            "text": "both a and b",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.question",
+        "pk": 63,
+        "fields": {
+            "exam": 2,
+            "text": "What is the correct syntax to output the type of a variable or object in Python?",
+            "marks": 1
+        }
+    },
+        {
+            "model": "cbt_app.choices",
+            "pk": 64,
+            "fields": {
+                "question": 63,
+                "text": "print(type(x))",
+                "is_correct": true
+            }
+        },
+        {
+            "model": "cbt_app.choices",
+            "pk": 65,
+            "fields": {
+                "question": 63,
+                "text": "print(typeof(x))",
+                "is_correct": false
+            }
+        },
+        {
+            "model": "cbt_app.choices",
+            "pk": 66,
+            "fields": {
+                "question": 63,
+                "text": "print(type)",
+                "is_correct": false
+            }
+        },
+        {
+            "model": "cbt_app.choices",
+            "pk": 67,
+            "fields": {
+                "question": 63,
+                "text": "print(type())",
+                "is_correct": false
+            }
+        },
+        {
+            "model": "cbt_app.question",
+            "pk": 68,
+            "fields": {
+                "exam": 2,
+                "text": "What is the correct way to create a function in Python?",
+                "marks": 1
+            }
+        },
+        {
+            "model": "cbt_app.choices",
+            "pk": 69,
+            "fields": {
+                "question": 68,
+                "text": "def myfunction()",
+                "is_correct": true
+            }
+        },
+        {
+            "model": "cbt_app.choices",
+            "pk": 70,
+            "fields": {
+                "question": 68,
+                "text": "create()",
+                "is_correct": false
+            }
+        },
+        {
+            "model": "cbt_app.choices",
+            "pk": 71,
+            "fields": {
+                "question": 68,
+                "text": "function()",
+                "is_correct": false
+            }
+        },
+    {
+        "model": "cbt_app.choices",
+        "pk": 72,
+        "fields": {
+            "question": 68,
+            "text": "create function()",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.question",
+        "pk": 73,
+        "fields": {
+            "exam": 2,
+            "text": "Which of the following is a Python tuple?",
+            "marks": 1
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 74,
+        "fields": {
+            "question": 73,
+            "text": "[1, 2, 3]",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 75,
+        "fields": {
+            "question": 73,
+            "text": "(1, 2, 3)",
+            "is_correct": true
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 76,
+        "fields": {
+            "question": 73,
+            "text": "{1, 2, 3}",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 77,
+        "fields": {
+            "question": 73,
+            "text": "{\"one\":1}",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.question",
+        "pk": 78,
+        "fields": {
+            "exam": 2,
+            "text": "Which operator is used for string concatenation in Python?",
+            "marks": 1
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 79,
+        "fields": {
+            "question": 78,
+            "text": "&",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 80,
+        "fields": {
+            "question": 78,
+            "text": "+",
+            "is_correct": true
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 81,
+        "fields": {
+            "question": 78,
+            "text": "*",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 82,
+        "fields": {
+            "question": 78,
+            "text": "%",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.question",
+        "pk": 83,
+        "fields": {
+            "exam": 2,
+            "text": "What is the output of len('Python')?",
+            "marks": 1
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 84,
+        "fields": {
+            "question": 83,
+            "text": "5",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 85,
+        "fields": {
+            "question": 83,
+            "text": "6",
+            "is_correct": true
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 86,
+        "fields": {
+            "question": 83,
+            "text": "7",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 87,
+        "fields": {
+            "question": 83,
+            "text": "Error",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.question",
+        "pk": 88,
+        "fields": {
+            "exam": 2,
+            "text": "Which method is used to remove the last item from a list?",
+            "marks": 1
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 89,
+        "fields": {
+            "question": 88,
+            "text": "delete()",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 90,
+        "fields": {
+            "question": 88,
+            "text": "remove()",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 91,
+        "fields": {
+            "question": 88,
+            "text": "pop()",
+            "is_correct": true
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 92,
+        "fields": {
+            "question": 88,
+            "text": "discard()",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.question",
+        "pk": 93,
+        "fields": {
+            "exam": 2,
+            "text": "What is the default value of the 'end' parameter in the print() function?",
+            "marks": 1
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 94,
+        "fields": {
+            "question": 93,
+            "text": "newline",
+            "is_correct": true
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 95,
+        "fields": {
+            "question": 93,
+            "text": "space",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 96,
+        "fields": {
+            "question": 93,
+            "text": "None",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 97,
+        "fields": {
+            "question": 93,
+            "text": "empty string",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.question",
+        "pk": 98,
+        "fields": {
+            "exam": 2,
+            "text": "Which keyword is used to create a class in Python?",
+            "marks": 1
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 99,
+        "fields": {
+            "question": 98,
+            "text": "function",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 100,
+        "fields": {
+            "question": 98,
+            "text": "class",
+            "is_correct": true
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 101,
+        "fields": {
+            "question": 98,
+            "text": "def",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 102,
+        "fields": {
+            "question": 98,
+            "text": "struct",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.question",
+        "pk": 103,
+        "fields": {
+            "exam": 2,
+            "text": "What is the output of bool(0) in Python?",
+            "marks": 1
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 104,
+        "fields": {
+            "question": 103,
+            "text": "True",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 105,
+        "fields": {
+            "question": 103,
+            "text": "False",
+            "is_correct": true
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 106,
+        "fields": {
+            "question": 103,
+            "text": "0",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 107,
+        "fields": {
+            "question": 103,
+            "text": "Error",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.question",
+        "pk": 108,
+        "fields": {
+            "exam": 2,
+            "text": "Which built-in function is used to get the absolute value of a number in Python?",
+            "marks": 1
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 109,
+        "fields": {
+            "question": 108,
+            "text": "absolute()",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 110,
+        "fields": {
+            "question": 108,
+            "text": "abs()",
+            "is_correct": true
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 111,
+        "fields": {
+            "question": 108,
+            "text": "fabs()",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 112,
+        "fields": {
+            "question": 108,
+            "text": "mod()",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.question",
+        "pk": 113,
+        "fields": {
+            "exam": 2,
+            "text": "Which of the following is not a valid Python data type?",
+            "marks": 1
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 114,
+        "fields": {
+            "question": 113,
+            "text": "list",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 115,
+        "fields": {
+            "question": 113,
+            "text": "array",
+            "is_correct": true
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 116,
+        "fields": {
+            "question": 113,
+            "text": "tuple",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 117,
+        "fields": {
+            "question": 113,
+            "text": "set",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.question",
+        "pk": 118,
+        "fields": {
+            "exam": 2,
+            "text": "What will be the output of: 'Hello'.lower()?",
+            "marks": 1
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 119,
+        "fields": {
+            "question": 118,
+            "text": "HELLO",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 120,
+        "fields": {
+            "question": 118,
+            "text": "hello",
+            "is_correct": true
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 121,
+        "fields": {
+            "question": 118,
+            "text": "Hello",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 122,
+        "fields": {
+            "question": 118,
+            "text": "error",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.question",
+        "pk": 123,
+        "fields": {
+            "exam": 2,
+            "text": "Which statement is used to exit a loop in Python?",
+            "marks": 1
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 124,
+        "fields": {
+            "question": 123,
+            "text": "break",
+            "is_correct": true
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 125,
+        "fields": {
+            "question": 123,
+            "text": "exit",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 126,
+        "fields": {
+            "question": 123,
+            "text": "stop",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 127,
+        "fields": {
+            "question": 123,
+            "text": "pass",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.question",
+        "pk": 128,
+        "fields": {
+            "exam": 2,
+            "text": "Which function is used to read input from the user in Python?",
+            "marks": 1
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 129,
+        "fields": {
+            "question": 128,
+            "text": "input()",
+            "is_correct": true
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 130,
+        "fields": {
+            "question": 128,
+            "text": "read()",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 131,
+        "fields": {
+            "question": 128,
+            "text": "scan()",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 132,
+        "fields": {
+            "question": 128,
+            "text": "get()",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.subject",
+        "pk": 133,
+        "fields": {
+            "name": "Node.js Developer Recruitment Test"
+        }
+    },
+    {
+        "model": "cbt_app.exam",
+        "pk": 134,
+        "fields": {
+            "subject": 133,
+            "name": "Node.js Developer Skill Assessment",
+            "duration_minutes": 45,
+            "published": true
+        }
+    },
+    {
+        "model": "cbt_app.question",
+        "pk": 135,
+        "fields": {
+            "exam": 134,
+            "text": "Which command initializes a Node.js project?",
+            "marks": 1
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 136,
+        "fields": {
+            "question": 135,
+            "text": "node init",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 137,
+        "fields": {
+            "question": 135,
+            "text": "npm init",
+            "is_correct": true
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 138,
+        "fields": {
+            "question": 135,
+            "text": "npm start",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 139,
+        "fields": {
+            "question": 135,
+            "text": "node start",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.question",
+        "pk": 140,
+        "fields": {
+            "exam": 134,
+            "text": "Which framework is most popular for Node.js web apps?",
+            "marks": 1
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 141,
+        "fields": {
+            "question": 140,
+            "text": "Django",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 142,
+        "fields": {
+            "question": 140,
+            "text": "Express.js",
+            "is_correct": true
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 143,
+        "fields": {
+            "question": 140,
+            "text": "Laravel",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 144,
+        "fields": {
+            "question": 140,
+            "text": "Flask",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.question",
+        "pk": 145,
+        "fields": {
+            "exam": 134,
+            "text": "Which file is the default entry point in Node.js?",
+            "marks": 1
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 146,
+        "fields": {
+            "question": 145,
+            "text": "index.js",
+            "is_correct": true
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 147,
+        "fields": {
+            "question": 145,
+            "text": "main.js",
+            "is_correct":false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 148,
+        "fields": {
+            "question": 145,
+            "text": "server.js",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 149,
+        "fields": {
+            "question": 145,
+            "text": "app.js",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.question",
+        "pk": 150,
+        "fields": {
+            "exam": 134,
+            "text": "Which keyword is used to import a module in Node.js?",
+            "marks": 1
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 151,
+        "fields": {
+            "question": 150,
+            "text": "import",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 152,
+        "fields": {
+            "question": 150,
+            "text": "require",
+            "is_correct":true
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 153,
+        "fields": {
+            "question": 150,
+            "text": "include",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 154,
+        "fields": {
+            "question": 150,
+            "text": "using",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.question",
+        "pk": 155,
+        "fields": {
+            "exam": 134,
+            "text": "Which Node.js module is used to create a server?",
+            "marks": 1
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 156,
+        "fields": {
+            "question": 155,
+            "text": "http",
+            "is_correct": true
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 157,
+        "fields": {
+            "question": 155,
+            "text": "fs",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 158,
+        "fields": {
+            "question": 155,
+            "text": "url",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 159,
+        "fields": {
+            "question": 155,
+            "text": "net",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.question",
+        "pk": 160,
+        "fields": {
+            "exam": 134,
+            "text": "Which command installs a package in Node.js?",
+            "marks": 1
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 161,
+        "fields": {
+            "question": 160,
+            "text": "npm install",
+            "is_correct": true
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 162,
+        "fields": {
+            "question": 160,
+            "text": "node install",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 163,
+        "fields": {
+            "question": 160,
+            "text": "pkg add",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 164,
+        "fields": {
+            "question": 160,
+            "text": "npm get",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.question",
+        "pk": 165,
+        "fields": {
+            "exam": 134,
+            "text": "Which database is commonly used with Node.js?",
+            "marks": 1
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 166,
+        "fields": {
+            "question": 165,
+            "text": "MySQL",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 167,
+        "fields": {
+            "question": 165,
+            "text": "MongoDB",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 168,
+        "fields": {
+            "question": 165,
+            "text": "PostgreSQL",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 169,
+        "fields": {
+            "question": 165,
+            "text": "All of the above",
+            "is_correct": true
+        }
+    },
+    {
+        "model": "cbt_app.question",
+        "pk": 170,
+        "fields": {
+            "exam": 134,
+            "text": "Which object is used to handle file operations in Node.js?",
+            "marks": 1
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 171,
+        "fields": {
+            "question": 170,
+            "text": "http",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 172,
+        "fields": {
+            "question": 170,
+            "text": "fs",
+            "is_correct": true
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 173,
+        "fields": {
+            "question": 170,
+            "text": "path",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 174,
+        "fields": {
+            "question": 170,
+            "text": "os",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.question",
+        "pk": 175,
+        "fields": {
+            "exam": 134,
+            "text": "Which Node.js method is used to read environment variables?",
+            "marks": 1
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 176,
+        "fields": {
+            "question": 175,
+            "text": "process.env",
+            "is_correct": true
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 177,
+        "fields": {
+            "question": 175,
+            "text": "env.process",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 178,
+        "fields": {
+            "question": 175,
+            "text": "read.env",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 179,
+        "fields": {
+            "question": 175,
+            "text": "get.env",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.question",
+        "pk": 180,
+        "fields": {
+            "exam": 134,
+            "text": "Which package manager is the default in Node.js?",
+            "marks": 1
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 181,
+        "fields": {
+            "question": 180,
+            "text": "npm",
+            "is_correct": true
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 182,
+        "fields": {
+            "question": 180,
+            "text": "yarn",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 183,
+        "fields": {
+            "question": 180,
+            "text": "pip",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 184,
+        "fields": {
+            "question": 180,
+            "text": "composer",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.question",
+        "pk": 185,
+        "fields": {
+            "exam": 134,
+            "text": "Which command runs a Node.js file named 'app.js'?",
+            "marks": 1
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 186,
+        "fields": {
+            "question": 185,
+            "text": "npm run app.js",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 187,
+        "fields": {
+            "question": 185,
+            "text": "node app.js",
+            "is_correct": true
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 188,
+        "fields": {
+            "question": 185,
+            "text": "run app.js",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 189,
+        "fields": {
+            "question": 185,
+            "text": "nodejs app.js",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.question",
+        "pk": 190,
+        "fields": {
+            "exam": 134,
+            "text": "Which method is used to read a file synchronously in Node.js?",
+            "marks": 1
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 191,
+        "fields": {
+            "question": 190,
+            "text": "fs.readFile()",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 192,
+        "fields": {
+            "question": 190,
+            "text": "fs.read()",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 193,
+        "fields": {
+            "question": 190,
+            "text": "fs.readFileSync()",
+            "is_correct": true
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 194,
+        "fields": {
+            "question": 190,
+            "text": "fs.open()",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.question",
+        "pk": 195,
+        "fields": {
+            "exam": 134,
+            "text": "How do you export a function from a module in Node.js?",
+            "marks": 1
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 196,
+        "fields": {
+            "question": 195,
+            "text": "exports.myFunc = ...",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 197,
+        "fields": {
+            "question": 195,
+            "text": "export myFunc",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 198,
+        "fields": {
+            "question": 195,
+            "text": "module.exports = ...",
+            "is_correct": true
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 199,
+        "fields": {
+            "question": 195,
+            "text": "send myFunc",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.question",
+        "pk": 200,
+        "fields": {
+            "exam": 134,
+            "text": "Which object represents the current process in Node.js?",
+            "marks": 1
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 201,
+        "fields": {
+            "question": 200,
+            "text": "current",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 202,
+        "fields": {
+            "question": 200,
+            "text": "process",
+            "is_correct": true
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 203,
+        "fields": {
+            "question": 200,
+            "text": "node",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 204,
+        "fields": {
+            "question": 200,
+            "text": "this",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.question",
+        "pk": 205,
+        "fields": {
+            "exam": 134,
+            "text": "Which method is used to parse JSON in Node.js?",
+            "marks": 1
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 206,
+        "fields": {
+            "question": 205,
+            "text": "JSON.parse()",
+            "is_correct": true
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 207,
+        "fields": {
+            "question": 205,
+            "text": "parseJSON()",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 208,
+        "fields": {
+            "question": 205,
+            "text": "JSON.stringify()",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 209,
+        "fields": {
+            "question": 205,
+            "text": "convertJSON()",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.question",
+        "pk": 210,
+        "fields": {
+            "exam": 134,
+            "text": "Which statement sets up a GET route in Express.js?",
+            "marks": 1
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 211,
+        "fields": {
+            "question": 210,
+            "text": "app.get('/', ...)",
+            "is_correct": true
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 212,
+        "fields": {
+            "question": 210,
+            "text": "get('/', ...)",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 213,
+        "fields": {
+            "question": 210,
+            "text": "route.get('/', ...)",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 214,
+        "fields": {
+            "question": 210,
+            "text": "express.get('/', ...)",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.question",
+        "pk": 215,
+        "fields": {
+            "exam": 134,
+            "text": "Which built-in Node.js module is used for path operations?",
+            "marks": 1
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 216,
+        "fields": {
+            "question": 215,
+            "text": "paths",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 217,
+        "fields": {
+            "question": 215,
+            "text": "os",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 218,
+        "fields": {
+            "question": 215,
+            "text": "path",
+            "is_correct": true
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 219,
+        "fields": {
+            "question": 215,
+            "text": "routes",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.question",
+        "pk": 220,
+        "fields": {
+            "exam": 134,
+            "text": "Which command updates all dependencies to their latest version in Node.js?",
+            "marks": 1
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 221,
+        "fields": {
+            "question": 220,
+            "text": "npm upgrade",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 222,
+        "fields": {
+            "question": 220,
+            "text": "npm update",
+            "is_correct": true
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 223,
+        "fields": {
+            "question": 220,
+            "text": "npm install latest",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 224,
+        "fields": {
+            "question": 220,
+            "text": "node upgrade",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.question",
+        "pk": 225,
+        "fields": {
+            "exam": 134,
+            "text": "Which statement is used to stop the Node.js process?",
+            "marks": 1
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 226,
+        "fields": {
+            "question": 225,
+            "text": "stop()",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 227,
+        "fields": {
+            "question": 225,
+            "text": "exit()",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 228,
+        "fields": {
+            "question": 225,
+            "text": "process.exit()",
+            "is_correct": true
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 229,
+        "fields": {
+            "question": 225,
+            "text": "node.exit()",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.question",
+        "pk": 230,
+        "fields": {
+            "exam": 134,
+            "text": "Which keyword loads the Express.js library?",
+            "marks": 1
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 231,
+        "fields": {
+            "question": 230,
+            "text": "import express",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 232,
+        "fields": {
+            "question": 230,
+            "text": "load express",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 233,
+        "fields": {
+            "question": 230,
+            "text": "require('express')",
+            "is_correct": true
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 234,
+        "fields": {
+            "question": 230,
+            "text": "express.load",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.question",
+        "pk": 235,
+        "fields": {
+            "exam": 134,
+            "text": "Which event signals that the process is about to exit?",
+            "marks": 1
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 236,
+        "fields": {
+            "question": 235,
+            "text": "'exit'",
+            "is_correct": true
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 237,
+        "fields": {
+            "question": 235,
+            "text": "'finish'",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 238,
+        "fields": {
+            "question": 235,
+            "text": "'close'",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 239,
+        "fields": {
+            "question": 235,
+            "text": "'stop'",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.question",
+        "pk": 240,
+        "fields": {
+            "exam": 134,
+            "text": "Which HTTP status code indicates success in Node.js?",
+            "marks": 1
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 241,
+        "fields": {
+            "question": 240,
+            "text": "404",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 242,
+        "fields": {
+            "question": 240,
+            "text": "200",
+            "is_correct": true
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 243,
+        "fields": {
+            "question": 240,
+            "text": "500",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 244,
+        "fields": {
+            "question": 240,
+            "text": "201",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.question",
+        "pk": 245,
+        "fields": {
+            "exam": 134,
+            "text": "How do you install Express.js in your project?",
+            "marks": 1
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 246,
+        "fields": {
+            "question": 245,
+            "text": "npm install express",
+            "is_correct": true
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 247,
+        "fields": {
+            "question": 245,
+            "text": "npm start express",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 248,
+        "fields": {
+            "question": 245,
+            "text": "node install express",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 249,
+        "fields": {
+            "question": 245,
+            "text": "express init",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.question",
+        "pk": 250,
+        "fields": {
+            "exam": 134,
+            "text": "Which method returns a list of files in a directory?",
+            "marks": 1
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 251,
+        "fields": {
+            "question": 250,
+            "text": "fs.readFile()",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 252,
+        "fields": {
+            "question": 250,
+            "text": "fs.readdir()",
+            "is_correct": true
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 253,
+        "fields": {
+            "question": 250,
+            "text": "fs.list()",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 254,
+        "fields": {
+            "question": 250,
+            "text": "fs.dir()",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.question",
+        "pk": 255,
+        "fields": {
+            "exam": 134,
+            "text": "Which file defines scripts and dependencies in a Node.js project?",
+            "marks": 1
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 256,
+        "fields": {
+            "question": 255,
+            "text": "package.json",
+            "is_correct": true
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 257,
+        "fields": {
+            "question": 255,
+            "text": "index.js",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 258,
+        "fields": {
+            "question": 255,
+            "text": "node_modules",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 259,
+        "fields": {
+            "question": 255,
+            "text": "app.js",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.subject",
+        "pk": 260,
+        "fields": {
+            "name": "PHP Developer Recruitment Test"
+        }
+    },
+    {
+        "model": "cbt_app.exam",
+        "pk": 261,
+        "fields": {
+            "subject": 260,
+            "name": "PHP Developer Skill Assessment",
+            "duration_minutes": 45,
+            "published": true
+        }
+    },
+    {
+        "model": "cbt_app.question",
+        "pk": 262,
+        "fields": {
+            "exam": 261,
+            "text": "Which symbol is used to declare a variable in PHP?",
+            "marks": 1
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 263,
+        "fields": {
+            "question": 262,
+            "text": "$",
+            "is_correct": true
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 264,
+        "fields": {
+            "question": 262,
+            "text": "#",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 265,
+        "fields": {
+            "question": 262,
+            "text": "%",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 266,
+        "fields": {
+            "question": 262,
+            "text": "&",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.question",
+        "pk": 267,
+        "fields": {
+            "exam": 261,
+            "text": "Which PHP function outputs text?",
+            "marks": 1
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 268,
+        "fields": {
+            "question": 267,
+            "text": "print()",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 269,
+        "fields": {
+            "question": 267,
+            "text": "echo",
+            "is_correct": true
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 270,
+        "fields": {
+            "question": 267,
+            "text": "console.log()",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 271,
+        "fields": {
+            "question": 267,
+            "text": "printf()",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.question",
+        "pk": 272,
+        "fields": {
+            "exam": 261,
+            "text": "What is the extension for PHP files?",
+            "marks": 1
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 273,
+        "fields": {
+            "question": 272,
+            "text": ".php",
+            "is_correct": true
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 274,
+        "fields": {
+            "question": 272,
+            "text": ".ph",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 275,
+        "fields": {
+            "question": 272,
+            "text": ".phtml",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 276,
+        "fields": {
+            "question": 272,
+            "text": ".php3",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.question",
+        "pk": 277,
+        "fields": {
+            "exam": 261,
+            "text": "Which superglobal variable holds form data in PHP?",
+            "marks": 1
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 278,
+        "fields": {
+            "question": 277,
+            "text": "$_GET",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 279,
+        "fields": {
+            "question": 277,
+            "text": "$_POST",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 280,
+        "fields": {
+            "question": 277,
+            "text": "$_REQUEST",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 281,
+        "fields": {
+            "question": 277,
+            "text": "All of the above",
+            "is_correct": true
+        }
+    },
+    {
+        "model": "cbt_app.question",
+        "pk": 282,
+        "fields": {
+            "exam": 261,
+            "text": "Which function is used to connect to MySQL in PHP?",
+            "marks": 1
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 283,
+        "fields": {
+            "question": 282,
+            "text": "mysqli_connect()",
+            "is_correct": true
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 284,
+        "fields": {
+            "question": 282,
+            "text": "mysql_connect()",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 285,
+        "fields": {
+            "question": 282,
+            "text": "db_connect()",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 286,
+        "fields": {
+            "question": 282,
+            "text": "connect_db()",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.question",
+        "pk": 287,
+        "fields": {
+            "exam": 261,
+            "text": "Which PHP statement includes another file?",
+            "marks": 1
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 288,
+        "fields": {
+            "question": 287,
+            "text": "import",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 289,
+        "fields": {
+            "question": 287,
+            "text": "include",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 290,
+        "fields": {
+            "question": 287,
+            "text": "require",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 291,
+        "fields": {
+            "question": 287,
+            "text": "Both include and require",
+            "is_correct": true
+        }
+    },
+    {
+        "model": "cbt_app.question",
+        "pk": 292,
+        "fields": {
+            "exam": 261,
+            "text": "Which function checks if a variable is set in PHP?",
+            "marks": 1
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 293,
+        "fields": {
+            "question": 292,
+            "text": "isset()",
+            "is_correct": true
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 294,
+        "fields": {
+            "question": 292,
+            "text": "empty()",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 295,
+        "fields": {
+            "question": 292,
+            "text": "is_null()",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 296,
+        "fields": {
+            "question": 292,
+            "text": "check()",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.question",
+        "pk": 297,
+        "fields": {
+            "exam": 261,
+            "text": "Which PHP function starts a session?",
+            "marks": 1
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 298,
+        "fields": {
+            "question": 297,
+            "text": "session_start()",
+            "is_correct": true
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 299,
+        "fields": {
+            "question": 297,
+            "text": "start_session()",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 300,
+        "fields": {
+            "question": 297,
+            "text": "open_session()",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 301,
+        "fields": {
+            "question": 297,
+            "text": "init_session()",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.question",
+        "pk": 302,
+        "fields": {
+            "exam": 261,
+            "text": "Which PHP function is used to hash passwords?",
+            "marks": 1
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 303,
+        "fields": {
+            "question": 302,
+            "text": "md5()",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 304,
+        "fields": {
+            "question": 302,
+            "text": "sha1()",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 305,
+        "fields": {
+            "question": 302,
+            "text": "password_hash()",
+            "is_correct": true
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 306,
+        "fields": {
+            "question": 302,
+            "text": "hash_password()",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.question",
+        "pk": 307,
+        "fields": {
+            "exam": 261,
+            "text": "Which PHP function counts array elements?",
+            "marks": 1
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 308,
+        "fields": {
+            "question": 307,
+            "text": "array_count()",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 309,
+        "fields": {
+            "question": 307,
+            "text": "size()",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 310,
+        "fields": {
+            "question": 307,
+            "text": "count()",
+            "is_correct": true
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 311,
+        "fields": {
+            "question": 307,
+            "text": "length()",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.question",
+        "pk": 312,
+        "fields": {
+            "exam": 261,
+            "text": "Which operator is used for string concatenation in PHP?",
+            "marks": 1
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 313,
+        "fields": {
+            "question": 312,
+            "text": ".",
+            "is_correct": true
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 314,
+        "fields": {
+            "question": 312,
+            "text": "+",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 315,
+        "fields": {
+            "question": 312,
+            "text": "&",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 316,
+        "fields": {
+            "question": 312,
+            "text": "concat",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.question",
+        "pk": 317,
+        "fields": {
+            "exam": 261,
+            "text": "How do you start a PHP block of code?",
+            "marks": 1
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 318,
+        "fields": {
+            "question": 317,
+            "text": "<?php",
+            "is_correct": true
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 319,
+        "fields": {
+            "question": 317,
+            "text": "<?",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 320,
+        "fields": {
+            "question": 317,
+            "text": "<%",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 321,
+        "fields": {
+            "question": 317,
+            "text": "<?=",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.question",
+        "pk": 322,
+        "fields": {
+            "exam": 261,
+            "text": "Which function returns the data type of a variable in PHP?",
+            "marks": 1
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 323,
+        "fields": {
+            "question": 322,
+            "text": "gettype()",
+            "is_correct": true
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 324,
+        "fields": {
+            "question": 322,
+            "text": "var_type()",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 325,
+        "fields": {
+            "question": 322,
+            "text": "type()",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 326,
+        "fields": {
+            "question": 322,
+            "text": "typeof()",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.question",
+        "pk": 327,
+        "fields": {
+            "exam": 261,
+            "text": "Which superglobal variable stores information about the server environment?",
+            "marks": 1
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 328,
+        "fields": {
+            "question": 327,
+            "text": "$_SERVER",
+            "is_correct": true
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 329,
+        "fields": {
+            "question": 327,
+            "text": "$_ENV",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 330,
+        "fields": {
+            "question": 327,
+            "text": "$_GLOBAL",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 331,
+        "fields": {
+            "question": 327,
+            "text": "$_VAR",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.question",
+        "pk": 332,
+        "fields": {
+            "exam": 261,
+            "text": "Which function is used to read a file into a string?",
+            "marks": 1
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 333,
+        "fields": {
+            "question": 332,
+            "text": "file_get_contents()",
+            "is_correct": true
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 334,
+        "fields": {
+            "question": 332,
+            "text": "read_file()",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 335,
+        "fields": {
+            "question": 332,
+            "text": "fread_all()",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 336,
+        "fields": {
+            "question": 332,
+            "text": "get_file()",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.question",
+        "pk": 337,
+        "fields": {
+            "exam": 261,
+            "text": "What does PHP stand for?",
+            "marks": 1
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 338,
+        "fields": {
+            "question": 337,
+            "text": "Personal Home Page",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 339,
+        "fields": {
+            "question": 337,
+            "text": "PHP: Hypertext Preprocessor",
+            "is_correct": true
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 340,
+        "fields": {
+            "question": 337,
+            "text": "Private Hosting Platform",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 341,
+        "fields": {
+            "question": 337,
+            "text": "Programming Homepage",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.question",
+        "pk": 342,
+        "fields": {
+            "exam": 261,
+            "text": "Which function in PHP is used to stop script execution?",
+            "marks": 1
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 343,
+        "fields": {
+            "question": 342,
+            "text": "exit()",
+            "is_correct": true
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 344,
+        "fields": {
+            "question": 342,
+            "text": "die()",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 345,
+        "fields": {
+            "question": 342,
+            "text": "break()",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 346,
+        "fields": {
+            "question": 342,
+            "text": "stop()",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.question",
+        "pk": 347,
+        "fields": {
+            "exam": 261,
+            "text": "Which function converts a string to lowercase in PHP?",
+            "marks": 1
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 348,
+        "fields": {
+            "question": 347,
+            "text": "strtolower()",
+            "is_correct": true
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 349,
+        "fields": {
+            "question": 347,
+            "text": "lowercase()",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 350,
+        "fields": {
+            "question": 347,
+            "text": "to_lower()",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 351,
+        "fields": {
+            "question": 347,
+            "text": "string_lower()",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.question",
+        "pk": 352,
+        "fields": {
+            "exam": 261,
+            "text": "Which superglobal variable in PHP is used to collect form data after submitting it with the POST method?",
+            "marks": 1
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 353,
+        "fields": {
+            "question": 352,
+            "text": "$_POST",
+            "is_correct": true
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 354,
+        "fields": {
+            "question": 352,
+            "text": "$_GET",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 355,
+        "fields": {
+            "question": 352,
+            "text": "$_REQUEST",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 356,
+        "fields": {
+            "question": 352,
+            "text": "$_FORM",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.question",
+        "pk": 357,
+        "fields": {
+            "exam": 261,
+            "text": "Which function is used to include the contents of one PHP file into another?",
+            "marks": 1
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 358,
+        "fields": {
+            "question": 357,
+            "text": "include()",
+            "is_correct": true
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 359,
+        "fields": {
+            "question": 357,
+            "text": "require_file()",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 360,
+        "fields": {
+            "question": 357,
+            "text": "import()",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 361,
+        "fields": {
+            "question": 357,
+            "text": "load()",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.question",
+        "pk": 362,
+        "fields": {
+            "exam": 261,
+            "text": "Which symbol is used to declare a variable in PHP?",
+            "marks": 1
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 363,
+        "fields": {
+            "question": 362,
+            "text": "$",
+            "is_correct": true
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 364,
+        "fields": {
+            "question": 362,
+            "text": "&",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 365,
+        "fields": {
+            "question": 362,
+            "text": "#",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 366,
+        "fields": {
+            "question": 362,
+            "text": "@",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.question",
+        "pk": 367,
+        "fields": {
+            "exam": 261,
+            "text": "Which function is used to determine the length of a string in PHP?",
+            "marks": 1
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 368,
+        "fields": {
+            "question": 367,
+            "text": "strlen()",
+            "is_correct": true
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 369,
+        "fields": {
+            "question": 367,
+            "text": "count()",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 370,
+        "fields": {
+            "question": 367,
+            "text": "size()",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 371,
+        "fields": {
+            "question": 367,
+            "text": "length()",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.question",
+        "pk": 372,
+        "fields": {
+            "exam": 261,
+            "text": "Which function is used to terminate the execution of a PHP script?",
+            "marks": 1
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 373,
+        "fields": {
+            "question": 372,
+            "text": "exit()",
+            "is_correct": true
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 374,
+        "fields": {
+            "question": 372,
+            "text": "stop()",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 375,
+        "fields": {
+            "question": 372,
+            "text": "terminate()",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 376,
+        "fields": {
+            "question": 372,
+            "text": "halt()",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.subject",
+        "pk": 377,
+        "fields": {
+            "name": "Salesforce Developer Recruitment Test"
+        }
+    },
+    {
+        "model": "cbt_app.exam",
+        "pk": 378,
+        "fields": {
+            "subject": 377,
+            "name": "Salesforce Developer Skill Assessment",
+            "duration_minutes": 45,
+            "published": true
+        }
+    },
+    {
+        "model": "cbt_app.question",
+        "pk": 379,
+        "fields": {
+            "exam": 378,
+            "text": "What does 'Apex' refer to in Salesforce?",
+            "marks": 1
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 380,
+        "fields": {
+            "question": 379,
+            "text": "A programming language",
+            "is_correct": true
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 381,
+        "fields": {
+            "question": 379,
+            "text": "A database",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 382,
+        "fields": {
+            "question": 379,
+            "text": "A UI framework",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 383,
+        "fields": {
+            "question": 379,
+            "text": "An API",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.question",
+        "pk": 384,
+        "fields": {
+            "exam": 378,
+            "text": "Which Salesforce tool is used for automation?",
+            "marks": 1
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 385,
+        "fields": {
+            "question": 384,
+            "text": "Flow Builder",
+            "is_correct": true
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 386,
+        "fields": {
+            "question": 384,
+            "text": "CodeIgniter",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 387,
+        "fields": {
+            "question": 384,
+            "text": "Pipeline",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 388,
+        "fields": {
+            "question": 384,
+            "text": "Workforce",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.question",
+        "pk": 389,
+        "fields": {
+            "exam": 378,
+            "text": "Which data model does Salesforce use?",
+            "marks": 1
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 390,
+        "fields": {
+            "question": 389,
+            "text": "Document",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 391,
+        "fields": {
+            "question": 389,
+            "text": "Relational",
+            "is_correct": true
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 392,
+        "fields": {
+            "question": 389,
+            "text": "Graph",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 393,
+        "fields": {
+            "question": 389,
+            "text": "Key-Value",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.question",
+        "pk": 394,
+        "fields": {
+            "exam": 378,
+            "text": "Which feature controls record access in Salesforce?",
+            "marks": 1
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 395,
+        "fields": {
+            "question": 394,
+            "text": "Profiles",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 396,
+        "fields": {
+            "question": 394,
+            "text": "Roles",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 397,
+        "fields": {
+            "question": 394,
+            "text": "Permission Sets",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 398,
+        "fields": {
+            "question": 394,
+            "text": "All of the above",
+            "is_correct": true
+        }
+    },
+    {
+        "model": "cbt_app.question",
+        "pk": 399,
+        "fields": {
+            "exam": 378,
+            "text": "Which API is used for Salesforce integration?",
+            "marks": 1
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 400,
+        "fields": {
+            "question": 399,
+            "text": "REST API",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 401,
+        "fields": {
+            "question": 399,
+            "text": "SOAP API",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 402,
+        "fields": {
+            "question": 399,
+            "text": "BULK API",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 403,
+        "fields": {
+            "question": 399,
+            "text": "All of the above",
+            "is_correct": true
+        }
+    },
+    {
+        "model": "cbt_app.question",
+        "pk": 404,
+        "fields": {
+            "exam": 378,
+            "text": "Which field type stores currency values?",
+            "marks": 1
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 405,
+        "fields": {
+            "question": 404,
+            "text": "Text",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 406,
+        "fields": {
+            "question": 404,
+            "text": "Currency",
+            "is_correct": true
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 407,
+        "fields": {
+            "question": 404,
+            "text": "Number",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 408,
+        "fields": {
+            "question": 404,
+            "text": "Money",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.question",
+        "pk": 409,
+        "fields": {
+            "exam": 378,
+            "text": "Which tool imports data into Salesforce?",
+            "marks": 1
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 410,
+        "fields": {
+            "question": 409,
+            "text": "Data Loader",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 411,
+        "fields": {
+            "question": 409,
+            "text": "Import Wizard",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 412,
+        "fields": {
+            "question": 409,
+            "text": "Both",
+            "is_correct": true
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 413,
+        "fields": {
+            "question": 409,
+            "text": "None",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.question",
+        "pk": 414,
+        "fields": {
+            "exam": 378,
+            "text": "Which is a trigger in Salesforce?",
+            "marks": 1
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 415,
+        "fields": {
+            "question": 414,
+            "text": "Automation Script",
+            "is_correct": true
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 416,
+        "fields": {
+            "question": 414,
+            "text": "UI component",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 417,
+        "fields": {
+            "question": 414,
+            "text": "Database table",
+            "is_correct": false
+        }
+    },
+    {
+        "model": "cbt_app.choices",
+        "pk": 418,
+        "fields": {
+            "question": 414,
+            "text": "Workflow",
+            "is_correct": false
+        }
+    },
+    {
+        "model":"cbt_app.question",
+        "pk":419,
+        "fields":{
+            "exam":378,
+            "text":"Which Salesforce Object stores leads?",
+            "marks":1
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":420,
+        "fields":{
+            "question":419,
+            "text":"Lead",
+            "is_correct":true
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":421,
+        "fields":{
+            "question":419,
+            "text":"Account",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":422,
+        "fields":{
+            "question":419,
+            "text":"Opportunity",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":423,
+        "fields":{
+            "question":419,
+            "text":"Contact",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.question",
+        "pk":424,
+        "fields":{
+            "exam":378,
+            "text":"Which Salesforce edition is cheapest?",
+            "marks":1
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":425,
+        "fields":{
+            "question":424,
+            "text":"Essentials",
+            "is_correct":true
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":426,
+        "fields":{
+            "question":424,
+            "text":"Professional",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":427,
+        "fields":{
+            "question":424,
+            "text":"Enterprise",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":428,
+        "fields":{
+            "question":424,
+            "text":"Unlimited",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.question",
+        "pk":429,
+        "fields":{
+            "exam":378,
+            "text":"Which is a Salesforce 'App'?",
+            "marks":1
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":430,
+        "fields":{
+            "question":429,
+            "text":"A collection of tabs",
+            "is_correct":true
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":431,
+        "fields":{
+            "question":429,
+            "text":"A database",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":432,
+        "fields":{
+            "question":429,
+            "text":"A workflow",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":433,
+        "fields":{
+            "question":429,
+            "text":"A page layout",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.question",
+        "pk":434,
+        "fields":{
+            "exam":378,
+            "text":"Which tool enables point-and-click custom object creation?",
+            "marks":1
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":435,
+        "fields":{
+            "question":434,
+            "text":"Flow Builder",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":436,
+        "fields":{
+            "question":434,
+            "text":"APEX",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":437,
+        "fields":{
+            "question":434,
+            "text":"Schema Builder",
+            "is_correct":true
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":438,
+        "fields":{
+            "question":434,
+            "text":"API Explorer",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.question",
+        "pk":439,
+        "fields":{
+            "exam":378,
+            "text":"What does SOQL stand for?",
+            "marks":1
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":440,
+        "fields":{
+            "question":439,
+            "text":"Salesforce Object Query Language",
+            "is_correct":true
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":441,
+        "fields":{
+            "question":439,
+            "text":"Service Oriented Query Language",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":442,
+        "fields":{
+            "question":439,
+            "text":"Simple Object Query Language",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":443,
+        "fields":{
+            "question":439,
+            "text":"Salesforce Online Query Language",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.question",
+        "pk":444,
+        "fields":{
+            "exam":378,
+            "text":"Which Salesforce feature manages duplicate records?",
+            "marks":1
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":445,
+        "fields":{
+            "question":444,
+            "text":"Duplicate management",
+            "is_correct":true
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":446,
+        "fields":{
+            "question":444,
+            "text":"Validation Rule",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":447,
+        "fields":{
+            "question":444,
+            "text":"Data Loader",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":448,
+        "fields":{
+            "question":444,
+            "text":"Reports",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.question",
+        "pk":449,
+        "fields":{
+            "exam":378,
+            "text":"Which security model controls field-level access?",
+            "marks":1
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":450,
+        "fields":{
+            "question":449,
+            "text":"Profile",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":451,
+        "fields":{
+            "question":449,
+            "text":"Roles",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":452,
+        "fields":{
+            "question":449,
+            "text":"Field-Level Security",
+            "is_correct":true
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":453,
+        "fields":{
+            "question":449,
+            "text":"Sharing Rule",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.question",
+        "pk":454,
+        "fields":{
+            "exam":378,
+            "text":"Which object represents an individual sale in Salesforce?",
+            "marks":1
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":455,
+        "fields":{
+            "question":454,
+            "text":"Contact",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":456,
+        "fields":{
+            "question":454,
+            "text":"Account",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":457,
+        "fields":{
+            "question":454,
+            "text":"lead",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":458,
+        "fields":{
+            "question":454,
+            "text":"Opportunity",
+            "is_correct":true
+        }
+    },
+    {
+        "model":"cbt_app.question",
+        "pk":459,
+        "fields":{
+            "exam":378,
+            "text":"What does a Validation Rule do?",
+            "marks":1
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":460,
+        "fields":{
+            "question":459,
+            "text":"Import data",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":461,
+        "fields":{
+            "question":459,
+            "text":"Delete record",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":462,
+        "fields":{
+            "question":459,
+            "text":"Automates Processes",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":463,
+        "fields":{
+            "question":459,
+            "text":"Ensures data quality ",
+            "is_correct":true
+        }
+    },
+    {
+        "model":"cbt_app.question",
+        "pk":464,
+        "fields":{
+            "exam":378,
+            "text":"Which technique is best for managing large batch updates in Salesforce?",
+            "marks":1
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":465,
+        "fields":{
+            "question":464,
+            "text":"REST API",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":466,
+        "fields":{
+            "question":464,
+            "text":"BULK API",
+            "is_correct":true
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":467,
+        "fields":{
+            "question":464,
+            "text":"Flow Builder",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":468,
+        "fields":{
+            "question":464,
+            "text":"Schema Builder",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.question",
+        "pk":469,
+        "fields":{
+            "exam":378,
+            "text":"Which tool is used for advanced workflow automation beyond basic workflow rules?",
+            "marks":1
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":470,
+        "fields":{
+            "question":469,
+            "text":"Schema Builder",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":471,
+        "fields":{
+            "question":469,
+            "text":"Duplicate management",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":472,
+        "fields":{
+            "question":469,
+            "text":"Process Builder",
+            "is_correct":true
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":473,
+        "fields":{
+            "question":469,
+            "text":"API Explorer",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.question",
+        "pk":474,
+        "fields":{
+            "exam":378,
+            "text":"Which data import method supports scheduling and automation?",
+            "marks":1
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":475,
+        "fields":{
+            "question":474,
+            "text":"Validation Rule",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":476,
+        "fields":{
+            "question":474,
+            "text":"Import Wizard",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":477,
+        "fields":{
+            "question":474,
+            "text":"Data Loader",
+            "is_correct":true
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":478,
+        "fields":{
+            "question":474,
+            "text":"API Explorer",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.question",
+        "pk":479,
+        "fields":{
+            "exam":378,
+            "text":"Which Salesforce object stores customer company information?",
+            "marks":1
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":480,
+        "fields":{
+            "question":479,
+            "text":"Contact",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":481,
+        "fields":{
+            "question":479,
+            "text":"lead",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":482,
+        "fields":{
+            "question":479,
+            "text":"Account",
+            "is_correct":true
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":483,
+        "fields":{
+            "question":479,
+            "text":"Opportunity",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.question",
+        "pk":484,
+        "fields":{
+            "exam":378,
+            "text":"What is the maximum number of master-detail relationships a custom object can have?",
+            "marks":1
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":485,
+        "fields":{
+            "question":484,
+            "text":"1",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":486,
+        "fields":{
+            "question":484,
+            "text":"2",
+            "is_correct":true
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":487,
+        "fields":{
+            "question":484,
+            "text":"3",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":488,
+        "fields":{
+            "question":484,
+            "text":"Unlimited",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.question",
+        "pk":489,
+        "fields":{
+            "exam":378,
+            "text":"Which Salesforce tool allows you to visualize object relationships?",
+            "marks":1
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":490,
+        "fields":{
+            "question":489,
+            "text":"Process Builder",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":491,
+        "fields":{
+            "question":489,
+            "text":"Flow Builder",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":492,
+        "fields":{
+            "question":489,
+            "text":"Schema Builder",
+            "is_correct":true
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":493,
+        "fields":{
+            "question":489,
+            "text":"Report Builder",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.question",
+        "pk":494,
+        "fields":{
+            "exam":378,
+            "text":"What is Lightning Experience in Salesforce?",
+            "marks":1
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":495,
+        "fields":{
+            "question":494,
+            "text":"A new UI framework",
+            "is_correct":true
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":496,
+        "fields":{
+            "question":494,
+            "text":"A database type",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":497,
+        "fields":{
+            "question":494,
+            "text":"An API",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":498,
+        "fields":{
+            "question":494,
+            "text":"A data migration tool",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.question",
+        "pk":499,
+        "fields":{
+            "exam":378,
+            "text":"Which permission is needed to export data from Salesforce?",
+            "marks":1
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":500,
+        "fields":{
+            "question":499,
+            "text":"API Enabled",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":501,
+        "fields":{
+            "question":499,
+            "text":"View All Data",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":502,
+        "fields":{
+            "question":499,
+            "text":"Export Reports",
+            "is_correct":true
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":503,
+        "fields":{
+            "question":499,
+            "text":"Modify All Data",
+            "is_correct":false
+        }
+    },
+    {
+        "model": "cbt_app.subject",
+        "pk": 504,
+        "fields": {
+            "name": "React-Native Developer Recruitment Test"
+        }
+    },
+    {
+        "model": "cbt_app.exam",
+        "pk": 505,
+        "fields": {
+            "subject": 504,
+            "name": "React-Native Developer Skill Assessment",
+            "duration_minutes": 45,
+            "published": true
+        }
+    },
+    {
+        "model":"cbt_app.question",
+        "pk":506,
+        "fields":{
+            "exam":505,
+            "text":"Which language is primarily used in React Native?",
+            "marks":1
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":507,
+        "fields":{
+            "question":506,
+            "text":"Python",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":508,
+        "fields":{
+            "question":506,
+            "text":"JavaScript",
+            "is_correct":true
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":509,
+        "fields":{
+            "question":506,
+            "text":"PHP",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":510,
+        "fields":{
+            "question":506,
+            "text":"Ruby",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.question",
+        "pk":511,
+        "fields":{
+            "exam":505,
+            "text":"Which commands starts a new React Native Project?",
+            "marks":1
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":512,
+        "fields":{
+            "question":511,
+            "text":"react-native init",
+            "is_correct":true
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":513,
+        "fields":{
+            "question":511,
+            "text":"npm init react",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":514,
+        "fields":{
+            "question":511,
+            "text":"expo start",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":515,
+        "fields":{
+            "question":511,
+            "text":"yarn start",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.question",
+        "pk":516,
+        "fields":{
+            "exam":505,
+            "text":"Which company created React Native?",
+            "marks":1
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":517,
+        "fields":{
+            "question":516,
+            "text":"Google",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":518,
+        "fields":{
+            "question":516,
+            "text":"Microsoft",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":519,
+        "fields":{
+            "question":516,
+            "text":"Facebook",
+            "is_correct":true
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":520,
+        "fields":{
+            "question":516,
+            "text":"Apple",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.question",
+        "pk":521,
+        "fields":{
+            "exam":505,
+            "text":"Which package allows navigation in React-Native?",
+            "marks":1
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":522,
+        "fields":{
+            "question":521,
+            "text":"react-navigation",
+            "is_correct":true
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":523,
+        "fields":{
+            "question":521,
+            "text":"react-router",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":524,
+        "fields":{
+            "question":521,
+            "text":"nav-react",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":525,
+        "fields":{
+            "question":521,
+            "text":"router-native",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.question",
+        "pk":526,
+        "fields":{
+            "exam":505,
+            "text":"Which tool helps debug React Native apps?",
+            "marks":1
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":527,
+        "fields":{
+            "question":526,
+            "text":"React Devtools",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":528,
+        "fields":{
+            "question":526,
+            "text":"Expo",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":529,
+        "fields":{
+            "question":526,
+            "text":"Chrome Devtools",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":530,
+        "fields":{
+            "question":526,
+            "text":"All of the above",
+            "is_correct":true
+        }
+    },
+    {
+        "model":"cbt_app.question",
+        "pk":531,
+        "fields":{
+            "exam":505,
+            "text":"Which method updates component state?",
+            "marks":1
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":532,
+        "fields":{
+            "question":531,
+            "text":"this.state()",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":533,
+        "fields":{
+            "question":531,
+            "text":"setState()",
+            "is_correct":true
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":534,
+        "fields":{
+            "question":531,
+            "text":"updateState()",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":535,
+        "fields":{
+            "question":531,
+            "text":"changeState()",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.question",
+        "pk":536,
+        "fields":{
+            "exam":505,
+            "text":"Which hook is used for state in React?",
+            "marks":1
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":537,
+        "fields":{
+            "question":536,
+            "text":"useState",
+            "is_correct":true
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":538,
+        "fields":{
+            "question":536,
+            "text":"useEffect",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":539,
+        "fields":{
+            "question":536,
+            "text":"useContext",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":540,
+        "fields":{
+            "question":536,
+            "text":"useReducer",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.question",
+        "pk":541,
+        "fields":{
+            "exam":505,
+            "text":"Which file contains dependencies in a React Native Project ?",
+            "marks":1
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":542,
+        "fields":{
+            "question":541,
+            "text":"package.json",
+            "is_correct":true
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":543,
+        "fields":{
+            "question":541,
+            "text":"app.json",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":544,
+        "fields":{
+            "question":541,
+            "text":"index.js",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":545,
+        "fields":{
+            "question":541,
+            "text":"config.js",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.question",
+        "pk":546,
+        "fields":{
+            "exam":505,
+            "text":"Which platform does React Native Support?",
+            "marks":1
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":547,
+        "fields":{
+            "question":546,
+            "text":"iOS",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":548,
+        "fields":{
+            "question":546,
+            "text":"Android",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":549,
+        "fields":{
+            "question":546,
+            "text":"Both",
+            "is_correct":true
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":550,
+        "fields":{
+            "question":546,
+            "text":"None",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.question",
+        "pk":551,
+        "fields":{
+            "exam":505,
+            "text":"What is the command to run a React Native app on Android?",
+            "marks":1
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":552,
+        "fields":{
+            "question":551,
+            "text":"react-native run-android",
+            "is_correct":true
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":553,
+        "fields":{
+            "question":551,
+            "text":"npm run android",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":554,
+        "fields":{
+            "question":551,
+            "text":"yarn start-android",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":555,
+        "fields":{
+            "question":551,
+            "text":"expo run-android",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.question",
+        "pk":556,
+        "fields":{
+            "exam":505,
+            "text":"What  is the command to run a React Native app on iOS?",
+            "marks":1
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":557,
+        "fields":{
+            "question":556,
+            "text":"react-native run-ios",
+            "is_correct":true
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":558,
+        "fields":{
+            "question":556,
+            "text":"npm run ios",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":559,
+        "fields":{
+            "question":556,
+            "text":"yarn ios",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":560,
+        "fields":{
+            "question":556,
+            "text":"expo run-ios",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.question",
+        "pk":561,
+        "fields":{
+            "exam":505,
+            "text":"Which core component is used to display text ?",
+            "marks":1
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":562,
+        "fields":{
+            "question":561,
+            "text":"<Label>",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":563,
+        "fields":{
+            "question":561,
+            "text":"<Text>",
+            "is_correct":true
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":564,
+        "fields":{
+            "question":561,
+            "text":"<Paragraph>",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":565,
+        "fields":{
+            "question":561,
+            "text":"<Span>",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.question",
+        "pk":566,
+        "fields":{
+            "exam":505,
+            "text":"Which core component is used to handle touch events?",
+            "marks":1
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":567,
+        "fields":{
+            "question":566,
+            "text":"<TouchableOpacity>",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":568,
+        "fields":{
+            "question":566,
+            "text":"<Button>",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":569,
+        "fields":{
+            "question":566,
+            "text":"<Pressable>",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":570,
+        "fields":{
+            "question":566,
+            "text":"All of the above",
+            "is_correct":true
+        }
+    },
+    {
+        "model":"cbt_app.question",
+        "pk":571,
+        "fields":{
+            "exam":505,
+            "text":"Which style system does React Native use?",
+            "marks":1
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":572,
+        "fields":{
+            "question":571,
+            "text":"CSS",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":573,
+        "fields":{
+            "question":571,
+            "text":"JavaScript styles",
+            "is_correct":true
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":574,
+        "fields":{
+            "question":571,
+            "text":"SCSS",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":575,
+        "fields":{
+            "question":571,
+            "text":"HTML styles",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.question",
+        "pk":576,
+        "fields":{
+            "exam":505,
+            "text":"Which module is used to store small pieces of data locally?",
+            "marks":1
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":577,
+        "fields":{
+            "question":576,
+            "text":"AsyncStorage",
+            "is_correct":true
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":578,
+        "fields":{
+            "question":576,
+            "text":"LocalStorage",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":579,
+        "fields":{
+            "question":576,
+            "text":"SessionStorage",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":580,
+        "fields":{
+            "question":576,
+            "text":"StorageAPI",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.question",
+        "pk":581,
+        "fields":{
+            "exam":505,
+            "text":"What is the default flex direction in React Native?",
+            "marks":1
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":582,
+        "fields":{
+            "question":581,
+            "text":"row",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":583,
+        "fields":{
+            "question":581,
+            "text":"column",
+            "is_correct":true
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":584,
+        "fields":{
+            "question":581,
+            "text":"row-reverse",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":585,
+        "fields":{
+            "question":581,
+            "text":"column-reverse",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.question",
+        "pk":586,
+        "fields":{
+            "exam":505,
+            "text":"Which hook is used to access context in React Native?",
+            "marks":1
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":587,
+        "fields":{
+            "question":586,
+            "text":"useContext",
+            "is_correct":true
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":588,
+        "fields":{
+            "question":586,
+            "text":"useState",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":589,
+        "fields":{
+            "question":586,
+            "text":"useReducer",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":590,
+        "fields":{
+            "question":586,
+            "text":"useEffect",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.question",
+        "pk":591,
+        "fields":{
+            "exam":505,
+            "text":"Which React Native API is used for animation?",
+            "marks":1
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":592,
+        "fields":{
+            "question":591,
+            "text":"Animated",
+            "is_correct":true
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":593,
+        "fields":{
+            "question":591,
+            "text":"Motion",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":594,
+        "fields":{
+            "question":591,
+            "text":"Transitions",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":595,
+        "fields":{
+            "question":591,
+            "text":"Animator",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.question",
+        "pk":596,
+        "fields":{
+            "exam":505,
+            "text":"Which package is used for vector icons in React Native?",
+            "marks":1
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":597,
+        "fields":{
+            "question":596,
+            "text":"react-native-vector-icons",
+            "is_correct":true
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":598,
+        "fields":{
+            "question":596,
+            "text":"react-icons",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":599,
+        "fields":{
+            "question":596,
+            "text":"react-native-icons",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":600,
+        "fields":{
+            "question":596,
+            "text":"vector-icons",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.question",
+        "pk":601,
+        "fields":{
+            "exam":505,
+            "text":"Which core component is used for scrollable views?",
+            "marks":1
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":602,
+        "fields":{
+            "question":601,
+            "text":"<ScrollView>",
+            "is_correct":true
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":603,
+        "fields":{
+            "question":601,
+            "text":"<FlatView>",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":604,
+        "fields":{
+            "question":601,
+            "text":"<Scrollable>",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":605,
+        "fields":{
+            "question":601,
+            "text":"<ListView>",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.question",
+        "pk":606,
+        "fields":{
+            "exam":505,
+            "text":"Which component is better for large lists?",
+            "marks":1
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":607,
+        "fields":{
+            "question":606,
+            "text":"<ScrollView>",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":608,
+        "fields":{
+            "question":606,
+            "text":"<FlatList>",
+            "is_correct":true
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":609,
+        "fields":{
+            "question":606,
+            "text":"<MapList>",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":610,
+        "fields":{
+            "question":606,
+            "text":"<GridList>",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.question",
+        "pk":611,
+        "fields":{
+            "exam":505,
+            "text":"Which hook runs code after component render?",
+            "marks":1
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":612,
+        "fields":{
+            "question":611,
+            "text":"useEffect",
+            "is_correct":true
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":613,
+        "fields":{
+            "question":611,
+            "text":"useState",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":614,
+        "fields":{
+            "question":611,
+            "text":"useMemo",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":615,
+        "fields":{
+            "question":611,
+            "text":"useCallback",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.question",
+        "pk":616,
+        "fields":{
+            "exam":505,
+            "text":"Which command installs an npm package?",
+            "marks":1
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":617,
+        "fields":{
+            "question":616,
+            "text":"npm install",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":618,
+        "fields":{
+            "question":616,
+            "text":"npm add",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":619,
+        "fields":{
+            "question":616,
+            "text":"yarn add",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":620,
+        "fields":{
+            "question":616,
+            "text":"Both npm install and yarn add",
+            "is_correct":true
+        }
+    },
+    {
+        "model":"cbt_app.question",
+        "pk":621,
+        "fields":{
+            "exam":505,
+            "text":"Which toolchain can be used to build React Native apps without Xcode or Android Studio?",
+            "marks":1
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":622,
+        "fields":{
+            "question":621,
+            "text":"Expo",
+            "is_correct":true
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":623,
+        "fields":{
+            "question":621,
+            "text":"Gradle",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":624,
+        "fields":{
+            "question":621,
+            "text":"Metro",
+            "is_correct":false
+        }
+    },
+    {
+        "model":"cbt_app.choices",
+        "pk":625,
+        "fields":{
+            "question":621,
+            "text":"Babel",
+            "is_correct":false
+        }
+    }
+
+]
+
+
+

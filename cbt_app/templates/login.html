@@ -1,0 +1,54 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div style="display:flex; justify-content:center; align-items:center; min-height:70vh; padding:20px;">
+    <div style="width:100%; max-width:420px; background:rgba(255,255,255,0.97); padding:30px; border-radius:12px; box-shadow:0 6px 20px rgba(0,0,0,0.25);">
+
+        <h2 style="margin-bottom:20px; color:#1a73e8; text-align:center;">🔑 Login</h2>
+        
+        <form method="post" style="display:flex; flex-direction:column; gap:15px;">
+            {% csrf_token %}
+            
+            <div>
+                <label style="font-weight:600; font-size:0.95rem;">Username</label>
+                <input type="text" name="username" placeholder="Enter your username" required 
+                       style="width:100%; padding:10px; border:1px solid #ccc; border-radius:6px; font-size:1rem; outline:none; transition:0.3s;">
+            </div>
+
+            <div>
+                <label style="font-weight:600; font-size:0.95rem;">Password</label>
+                <input type="password" name="password" placeholder="Enter your password" required 
+                       style="width:100%; padding:10px; border:1px solid #ccc; border-radius:6px; font-size:1rem; outline:none; transition:0.3s;">
+            </div>
+
+            <button type="submit" 
+                    style="background:#1a73e8; border:none; padding:10px; border-radius:6px; color:white; font-size:1rem; cursor:pointer; transition:0.3s;">
+                Login
+            </button>
+        </form>
+
+        <p style="margin-top:15px; font-size:0.95rem; text-align:center; color:#555;">
+            Don't have an account? 
+            <a href="{% url 'register' %}" style="color:#1a73e8; text-decoration:none; font-weight:500;">Register here</a>
+        </p>
+    </div>
+</div>
+
+<!-- Focus & hover effects -->
+<script>
+    document.querySelectorAll("input").forEach(inp => {
+        inp.addEventListener("focus", () => {
+            inp.style.border = "1px solid #1a73e8";
+            inp.style.boxShadow = "0 0 5px rgba(26,115,232,0.5)";
+        });
+        inp.addEventListener("blur", () => {
+            inp.style.border = "1px solid #ccc";
+            inp.style.boxShadow = "none";
+        });
+    });
+
+    const btn = document.querySelector("button");
+    btn.addEventListener("mouseover", () => btn.style.opacity = "0.9");
+    btn.addEventListener("mouseout", () => btn.style.opacity = "1");
+</script>
+{% endblock %}

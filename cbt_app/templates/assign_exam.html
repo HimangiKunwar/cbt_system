@@ -1,0 +1,79 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="container" style="max-width: 600px; margin: 40px auto;">
+    <h2>Assign Exam to Student</h2>
+
+    {% if messages %}
+        {% for message in messages %}
+            <div class="alert {{ message.tags }}">{{ message }}</div>
+        {% endfor %}
+    {% endif %}
+
+    <form method="post" novalidate>
+        {% csrf_token %}
+
+        <div class="form-group">
+            <label for="exam">Select Exam:</label>
+            <select name="exam" id="exam" class="form-control" required>
+                <option value="" disabled selected>Select an exam</option>
+                {% for exam in exams %}
+                    <option value="{{ exam.id }}">{{ exam.name }} ({{ exam.subject.name }})</option>
+                {% endfor %}
+            </select>
+        </div>
+
+        <div class="form-group" style="margin-top: 15px;">
+            <label for="student">Select Student:</label>
+            <select name="student" id="student" class="form-control" required>
+                <option value="" disabled selected>Select a student</option>
+                {% for student in students %}
+                    <option value="{{ student.id }}">{{ student.username }} ({{ student.email }})</option>
+                {% endfor %}
+            </select>
+        </div>
+
+        <button type="submit" class="btn btn-primary" style="margin-top: 25px;">Assign Exam</button>
+    </form>
+
+    <a href="{% url 'admin_dashboard' %}" style="display: inline-block; margin-top: 20px;">← Back to Dashboard</a>
+</div>
+
+<style>
+    .form-group label {
+        font-weight: bold;
+    }
+    .form-control {
+        width: 100%;
+        padding: 8px 12px;
+        border-radius: 6px;
+        border: 1px solid #ccc;
+        font-size: 14px;
+    }
+    .btn-primary {
+        background-color: #2980b9;
+        color: white;
+        padding: 10px 18px;
+        border: none;
+        border-radius: 8px;
+        font-size: 15px;
+        cursor: pointer;
+    }
+    .btn-primary:hover {
+        background-color: #21618c;
+    }
+    .alert {
+        padding: 10px 15px;
+        border-radius: 6px;
+        margin-bottom: 20px;
+    }
+    .alert.success {
+        background-color: #2ecc71;
+        color: white;
+    }
+    .alert.error {
+        background-color: #e74c3c;
+        color: white;
+    }
+</style>
+{% endblock %}

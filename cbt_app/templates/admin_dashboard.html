@@ -1,0 +1,232 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="dashboard-container">
+    <div class="dashboard-card">
+        <h2 class="title">📊 Admin Dashboard</h2>
+
+        <!-- Students Section -->
+        <div class="section">
+            <h4>👨‍🎓 Students</h4>
+            {% if students|length == 0 %}
+                <p class="muted">No students yet.</p>
+            {% else %}
+                <p>Total Students: <strong>{{ students|length }}</strong></p>
+
+                <div class="student-list">
+                    {% for student in students %}
+                        <div class="student-card {% if student.is_active %}active{% else %}inactive{% endif %}">
+                            <p><strong>{{ student.username }}</strong> ({{ student.email }})</p>
+                            <p>Status: 
+                                {% if student.is_active %}
+                                    ✅ Active
+                                {% else %}
+                                    ⛔ Inactive
+                                {% endif %}
+                            </p>
+
+                            {% if not student.is_active %}
+                                <a href="{% url 'approve_student' student.id %}" class="btn btn-success">✔ Approve</a>
+                            {% else %}
+                                <span class="btn btn-secondary">Approved</span>
+                            {% endif %}
+
+                            <!-- ✅ Allow Re-Test Section -->
+                            <div class="retest-section mt-2">
+                                {% for attempt in student.exam_attempts.all %}
+                                    <a href="{% url 'allow_retest' student.id attempt.exam.id %}" 
+                                       class="btn btn-warning btn-sm">🔄 Re-Test: {{ attempt.exam.name }}</a>
+                                {% empty %}
+                                    <p class="muted">No exams attempted yet.</p>
+                                {% endfor %}
+                            </div>
+                        </div>
+                    {% endfor %}
+                </div>
+            {% endif %}
+            <a href="{% url 'add_student' %}" class="btn btn-success mt-2">➕ Add Student</a>
+        </div>
+
+        <!-- Exams Section -->
+        <div class="section mt-4">
+            <h4>📝 Exams</h4>
+            <div class="exam-list">
+                {% for exam in exams %}
+                    <div class="exam-card">
+                        <h5>{{ exam.name }}</h5>
+                        <p class="muted">({{ exam.subject.name }})</p>
+                        <a href="{% url 'add_question' exam.id %}" class="btn btn-sm btn-warning">➕ Add Question</a>
+                    </div>
+                {% empty %}
+                    <p class="muted">No exams available.</p>
+                {% endfor %}
+            </div>
+        </div>
+
+        <!-- Assignments Section -->
+        <div class="section mt-4">
+            <h4>📋 Assignments</h4>
+            <a href="{% url 'assign_exam' %}" class="btn btn-primary">➕ Assign Exams to Students</a>
+        </div>
+
+        <!-- Results -->
+        <div class="section mt-4" style="text-align:center;">
+            <a href="{% url 'view_results' %}" class="btn btn-primary">📑 View Results</a>
+        </div>
+    </div>
+</div>
+
+<style>
+    .dashboard-container {
+        display: flex;
+        justify-content: center;
+        padding: 20px;
+    }
+
+    .dashboard-card {
+        background: rgba(255, 255, 255, 0.95);
+        padding: 30px;
+        border-radius: 16px;
+        width: 95%;
+        max-width: 1100px;
+        box-shadow: 0 6px 16px rgba(0,0,0,0.2);
+        animation: fadeIn 0.6s ease-in-out;
+    }
+
+    .title {
+        font-size: 28px;
+        font-weight: bold;
+        margin-bottom: 20px;
+        color: #2c3e50;
+        text-align: center;
+    }
+
+    .section {
+        margin-bottom: 30px;
+    }
+
+    /* Students Grid */
+    .student-list {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 15px;
+        margin-top: 15px;
+    }
+
+    .student-card {
+        background: #f8f9fa;
+        padding: 15px;
+        border-radius: 10px;
+        box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+        transition: 0.25s ease;
+    }
+
+    .student-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+    }
+
+    .student-card.active {
+        border-left: 6px solid #27ae60;
+    }
+
+    .student-card.inactive {
+        border-left: 6px solid #e74c3c;
+    }
+
+    /* Re-Test Section */
+    .retest-section {
+        margin-top: 10px;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    /* Exams Grid */
+    .exam-list {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 20px;
+    }
+
+    .exam-card {
+        background: linear-gradient(135deg, #fdfbfb, #ebedee);
+        padding: 18px;
+        border-radius: 12px;
+        text-align: center;
+        transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .exam-card:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+    }
+
+    h5 {
+        margin: 0;
+        font-size: 17px;
+        font-weight: bold;
+        color: #2c3e50;
+    }
+
+    .muted {
+        color: #777;
+        font-size: 14px;
+        margin-bottom: 10px;
+    }
+
+    .btn {
+        padding: 8px 14px;
+        border-radius: 8px;
+        font-size: 13px;
+        font-weight: bold;
+        text-decoration: none;
+        display: inline-block;
+        transition: 0.25s ease;
+    }
+
+    .btn-success {
+        background: #27ae60;
+        color: white;
+    }
+    .btn-success:hover {
+        background: #219150;
+    }
+
+    .btn-primary {
+        background: #2980b9;
+        color: white;
+    }
+    .btn-primary:hover {
+        background: #21618c;
+    }
+
+    .btn-warning {
+        background: #f39c12;
+        color: white;
+    }
+    .btn-warning:hover {
+        background: #d68910;
+    }
+
+    .btn-secondary {
+        background: #7f8c8d;
+        color: white;
+    }
+
+    /* Fade in animation */
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(10px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Mobile Responsive */
+    @media (max-width: 600px) {
+        .dashboard-card {
+            padding: 20px;
+        }
+        .title {
+            font-size: 22px;
+        }
+    }
+</style>
+{% endblock %}

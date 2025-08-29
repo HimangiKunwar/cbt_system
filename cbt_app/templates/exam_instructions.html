@@ -1,0 +1,142 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block content %}
+<div class="exam-modal-overlay">
+    <div class="exam-instruction-modal">
+        <h3>Instructions for {{ exam.name }}</h3>
+        <ul class="instructions-list">
+            <li>Please ensure you have a stable internet connection.</li>
+            <li>Do not refresh or close the window once the exam starts.</li>
+            <li>You will have <strong>{{ exam.duration_minutes }} minutes</strong> to complete this exam.</li>
+            <li>Each question carries equal marks unless specified.</li>
+            <li>Your answers will be auto-submitted when time runs out.</li>
+        </ul>
+        <div class="button-group">
+            <form action="{% url 'take_exam' exam.id %}" method="get">
+                <button type="submit" class="btn btn-green">I Agree, Start Exam</button>
+            </form>
+            <a href="{% url 'exam_list' %}" class="btn btn-red">Cancel</a>
+        </div>
+    </div>
+</div>
+
+<style>
+/* --- Overlay & Modal --- */
+.exam-modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 21, 41, 0.65);
+    z-index: 9999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.exam-instruction-modal {
+    background: #fff;
+    padding: 2.7rem 2.5rem 2.1rem 2.5rem;
+    border-radius: 20px;
+    box-shadow: 0 8px 40px rgba(33, 58, 131, 0.20), 0 1.5px 4px rgba(30,60,100,0.07);
+    max-width: 420px;
+    width: 95%;
+    text-align: left;
+    animation: modalPopIn 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes modalPopIn {
+    0% { transform: scale(0.93); opacity: 0; }
+    100% { transform: scale(1); opacity: 1; }
+}
+
+/* --- Header --- */
+.exam-instruction-modal h3 {
+    font-size: 1.45rem;
+    font-weight: 700;
+    color: #164690;
+    margin-bottom: 1.1rem;
+    text-align: center;
+    letter-spacing: 0.02em;
+}
+
+/* --- List --- */
+.instructions-list {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 2rem 0;
+}
+
+.instructions-list li {
+    margin-bottom: 0.77rem;
+    color: #222b45;
+    font-size: 1.07rem;
+    position: relative;
+    padding-left: 1.5em;
+}
+
+.instructions-list li:before {
+    content: "•";
+    color: #3168b8;
+    position: absolute;
+    left: 0;
+    font-size: 1.2em;
+    top: 0.02em;
+}
+
+/* --- Buttons group --- */
+.button-group {
+    display: flex;
+    justify-content: center;
+    gap: 1.1rem;
+}
+
+.btn {
+    font-size: 1.06rem;
+    font-weight: 600;
+    padding: 0.82em 1.75em;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    transition: background 0.2s, box-shadow 0.2s;
+    box-shadow: 0 1px 2.5px rgba(0,0,0,0.10);
+    outline: none;
+    margin-top: 7px;
+    letter-spacing: .015em;
+}
+
+.btn-green {
+    background: linear-gradient(90deg,#31d472 0%,#16a34a 100%);
+    color: #fff;
+    border: none;
+}
+.btn-green:hover {
+    background: linear-gradient(90deg,#23b35b 0%,#128136 100%);
+}
+
+.btn-red {
+    background: linear-gradient(90deg,#e65c5c 0%,#b71c1c 100%);
+    color: #fff;
+    border: none;
+}
+.btn-red:hover {
+    background: linear-gradient(90deg,#b71c1c,#b71c1c 100%);
+    opacity: 0.86;
+}
+
+/* --- Responsive --- */
+@media (max-width: 550px) {
+    .exam-instruction-modal {
+        padding: 1.2rem 0.7rem 1rem 0.7rem;
+        max-width: 98vw;
+    }
+    .btn {
+        width: 100%;
+        padding: .9em .5em;
+    }
+    .button-group {
+        flex-direction: column;
+        gap: 0.75rem;
+    }
+}
+</style>
+{% endblock %}

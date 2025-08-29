@@ -1,0 +1,120 @@
+{% extends "base.html" %}
+{% block content %}
+
+        <h2 class="title">📚 Available Exams</h2>
+
+        <div class="exam-grid">
+            {% for exam in exams %}
+            <div class="exam-card">
+                <h3>{{ exam.name }}</h3>
+                <p class="subject">{{ exam.subject.name }}</p>
+                <p class="duration">⏱ Duration: {{ exam.duration_minutes }} mins</p>
+
+                {% if exam.id in attempted_exam_ids %}
+                    <button class="btn btn-disabled" disabled>✔ Attempted</button>
+                {% else %}
+                    <a href="{% url 'exam_instructions' exam.id %}" class="btn btn-success">🚀 Start</a>
+                {% endif %}
+            </div>
+            {% empty %}
+            <p class="no-exams">No exams available yet.</p>
+            {% endfor %}
+        </div>
+
+
+<style>
+/* Background section */
+.exam-section {
+    background: linear-gradient(135deg, #899abbff, #d3e2fcff);
+    min-height: 100vh;
+    padding: 40px 20px;
+    color: #363434ff;
+}
+
+/* Title */
+.title {
+    text-align: center;
+    font-size: 2.2rem;
+    font-weight: bold;
+    margin-bottom: 30px;
+    color: #f1f1f1;
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+}
+
+/* Grid layout */
+.exam-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+/* Exam Card */
+.exam-card {
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(8px);
+    padding: 20px;
+    border-radius: 14px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.3);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.exam-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 24px rgba(0,0,0,0.4);
+}
+
+/* Card content */
+.exam-card h3 {
+    margin: 0 0 10px;
+    font-size: 1.4rem;
+    color: #fff;
+}
+
+.exam-card .subject {
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: #dcdcdc;
+}
+
+.exam-card .duration {
+    font-size: 0.9rem;
+    margin-bottom: 15px;
+    color: #ffdd57;
+    font-weight: bold;
+}
+
+/* Buttons */
+.btn {
+    display: block;
+    text-align: center;
+    padding: 10px;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.25s;
+}
+
+.btn-success {
+    background: #27ae60;
+    color: #fff;
+}
+.btn-success:hover {
+    background: #1f8a4d;
+}
+
+.btn-disabled {
+    background: #7f8c8d;
+    color: #ccc;
+    cursor: not-allowed;
+}
+
+/* No exams text */
+.no-exams {
+    grid-column: 1 / -1;
+    text-align: center;
+    color: #eee;
+    font-style: italic;
+}
+</style>
+{% endblock %}

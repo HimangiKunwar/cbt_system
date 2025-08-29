@@ -1,0 +1,142 @@
+{% extends "base.html" %}
+{% block content %}
+<style>
+    /* Background overlay for visibility */
+    .form-container {
+        max-width: 800px;
+        margin: 40px auto;
+        background: rgba(255, 255, 255, 0.92);
+        padding: 25px;
+        border-radius: 12px;
+        box-shadow: 0px 6px 20px rgba(0,0,0,0.2);
+        font-family: Arial, sans-serif;
+    }
+
+    .form-container h2 {
+        text-align: center;
+        margin-bottom: 20px;
+        color: #2c3e50;
+    }
+
+    label {
+        font-weight: bold;
+        display: block;
+        margin-bottom: 6px;
+        color: #34495e;
+    }
+
+    input[type="text"], textarea, select {
+        width: 100%;
+        padding: 10px;
+        border: 1px solid #ccc;
+        border-radius: 8px;
+        margin-bottom: 15px;
+        font-size: 14px;
+        transition: 0.3s ease;
+    }
+
+    input[type="text"]:focus, textarea:focus, select:focus {
+        border-color: #3498db;
+        outline: none;
+        box-shadow: 0px 0px 6px rgba(52, 152, 219, 0.7);
+    }
+
+    .options-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(48%, 1fr));
+        gap: 15px;
+    }
+
+    .radio-group {
+        margin: 15px 0;
+    }
+
+    .radio-group label {
+        font-weight: normal;
+        margin-right: 15px;
+        cursor: pointer;
+    }
+
+    .btn {
+        display: inline-block;
+        padding: 10px 18px;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        font-size: 15px;
+        font-weight: bold;
+        transition: 0.3s ease;
+        text-decoration: none;
+    }
+
+    .btn-primary {
+        background-color: #27ae60;
+        color: #fff;
+    }
+
+    .btn-primary:hover {
+        background-color: #219150;
+    }
+
+    .btn-secondary {
+        background-color: #e74c3c;
+        color: #fff;
+    }
+
+    .btn-secondary:hover {
+        background-color: #c0392b;
+    }
+
+    .btn-row {
+        display: flex;
+        justify-content: space-between;
+        margin-top: 20px;
+    }
+</style>
+
+<div class="form-container">
+    <h2>➕ Add Question to {{ exam.name }}</h2>
+    <form method="POST">
+        {% csrf_token %}
+        
+        <label for="id_exam">Exam:</label>
+        {{ form.exam }}
+
+        <label for="id_text">Question Text:</label>
+        {{ form.text }}
+
+        <label for="id_marks">Marks:</label>
+        {{ form.marks }}
+
+        <h3>Options</h3>
+        <div class="options-grid">
+            <div>
+                <label>Option 1</label>
+                {{ form.option1 }}
+            </div>
+            <div>
+                <label>Option 2</label>
+                {{ form.option2 }}
+            </div>
+            <div>
+                <label>Option 3</label>
+                {{ form.option3 }}
+            </div>
+            <div>
+                <label>Option 4</label>
+                {{ form.option4 }}
+            </div>
+        </div>
+
+        <div class="radio-group">
+            <label>Correct Answer:</label><br>
+            {{ form.correct_option }}
+        </div>
+
+        <div class="btn-row">
+            <button type="submit" class="btn btn-primary">💾 Save Question</button>
+            <a href="{% url 'admin_dashboard' %}" class="btn btn-secondary">❌ Cancel</a>
+        </div>
+    </form>
+</div>
+{% endblock %}
